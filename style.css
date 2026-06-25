@@ -12,7 +12,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); background: var(--cream); font-family: "DM Sans", "Noto Sans SC", sans-serif; overflow-x: hidden; }
+body { margin: 0; color: var(--ink); background: var(--cream); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; overflow-x: hidden; }
 a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
@@ -33,7 +33,7 @@ img { display: block; width: 100%; }
 .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--orange); font-size: 13px; font-weight: 800; letter-spacing: .08em; margin-bottom: 25px; }
 .eyebrow span { width: 24px; height: 2px; background: var(--orange); }
 h1 { margin: 0; font-size: clamp(56px, 6.2vw, 91px); line-height: .99; letter-spacing: -.075em; font-weight: 900; }
-h1 em { color: var(--orange); font-family: "Ma Shan Zheng", cursive; font-weight: 400; font-style: normal; letter-spacing: -.02em; position: relative; }
+h1 em { color: var(--orange); font-family: "STKaiti", "KaiTi", cursive; font-weight: 700; font-style: normal; letter-spacing: -.02em; position: relative; }
 h1 em::after { content: ""; position: absolute; left: 2%; right: 0; bottom: -4px; height: 8px; border-top: 3px solid var(--orange); border-radius: 50%; }
 .hero-copy > p { max-width: 480px; margin: 28px 0; color: var(--muted); line-height: 1.85; font-size: 15px; }
 .hero-actions { display: flex; align-items: center; gap: 12px; }
@@ -56,7 +56,7 @@ h1 em::after { content: ""; position: absolute; left: 2%; right: 0; bottom: -4px
 .note-one strong { font-size: 14px; }
 .note-two { right: -1%; bottom: 18%; padding: 11px 17px; border-radius: 999px; font-weight: 700; transform: rotate(4deg); }
 .note-two span { color: var(--orange); font-size: 18px; margin-right: 5px; }
-.doodle { position: absolute; z-index: 3; font-family: "Ma Shan Zheng"; font-size: 36px; color: var(--orange); }
+.doodle { position: absolute; z-index: 3; font-family: "STKaiti", "KaiTi", cursive; font-size: 36px; color: var(--orange); }
 .doodle-one { right: 2%; top: 15%; }
 .doodle-two { left: 6%; bottom: 10%; transform: rotate(25deg); }
 .doodle-three { right: 14%; bottom: 5%; }
@@ -107,7 +107,7 @@ h1 em::after { content: ""; position: absolute; left: 2%; right: 0; bottom: -4px
 .star-number { color: var(--orange); font-size: 11px; letter-spacing: .18em; font-weight: 800; }
 .star-copy h3 { margin: 8px 0 0; font-size: clamp(44px, 5vw, 68px); letter-spacing: -.06em; }
 .star-copy > p { margin: 4px 0 24px; color: var(--muted); font-size: 13px; }
-.star-copy blockquote { margin: 0 0 28px; font-family: "Ma Shan Zheng"; font-size: 22px; line-height: 1.55; }
+.star-copy blockquote { margin: 0 0 28px; font-family: "STKaiti", "KaiTi", cursive; font-size: 22px; line-height: 1.55; }
 .vote-button { align-self: start; border: 0; border-radius: 999px; padding: 13px 18px; color: white; background: var(--ink); font-size: 12px; font-weight: 700; }
 .vote-button span { color: #ffad94; font-size: 18px; }
 .vote-button strong { margin-left: 8px; }
@@ -172,7 +172,7 @@ h1 em::after { content: ""; position: absolute; left: 2%; right: 0; bottom: -4px
 .info-item strong { font-size: 14px; }
 
 .quote-section { min-height: 370px; display: grid; place-items: center; text-align: center; position: relative; overflow: hidden; background: var(--sage); color: #253026; padding: 70px 20px; }
-.quote-section p { position: relative; z-index: 2; margin: 0; font-family: "Ma Shan Zheng"; font-size: clamp(38px, 5vw, 64px); line-height: 1.4; }
+.quote-section p { position: relative; z-index: 2; margin: 0; font-family: "STKaiti", "KaiTi", cursive; font-size: clamp(38px, 5vw, 64px); line-height: 1.4; }
 .big-paw { position: absolute; font-size: 320px; opacity: .06; transform: rotate(-15deg); }
 .yarn { position: absolute; right: 8%; bottom: 5%; font-size: 72px; animation: float 3s ease-in-out infinite; }
 @keyframes float { 50% { transform: translateY(-13px) rotate(8deg); } }
@@ -187,14 +187,29 @@ h1 em::after { content: ""; position: absolute; left: 2%; right: 0; bottom: -4px
 .booking-form input, .booking-form select, .booking-form textarea { width: 100%; margin-top: 8px; padding: 14px 15px; border: 1px solid var(--line); border-radius: 13px; outline: none; background: #fffdfa; font-size: 14px; transition: border-color .25s, box-shadow .25s; }
 .booking-form input:focus, .booking-form select:focus, .booking-form textarea:focus { border-color: var(--orange); box-shadow: 0 0 0 3px rgba(238,130,93,.12); }
 .booking-form textarea { resize: vertical; }
+.consent-field { display: flex !important; align-items: flex-start; gap: 9px; color: var(--muted); line-height: 1.5; font-weight: 500 !important; cursor: pointer; }
+.consent-field input { width: 17px; height: 17px; flex: 0 0 auto; margin: 1px 0 0; accent-color: var(--orange); }
+.consent-field span { display: block; }
 .submit-button { width: 100%; padding: 16px 24px; background: var(--orange); }
 .form-status { min-height: 20px; margin: 13px 0 0; text-align: center; color: #587353; font-size: 13px; font-weight: 700; }
+.form-status.error { color: #b85136; }
+
+.policy-section { padding: 0 max(5vw, calc((100vw - 1160px) / 2)) 80px; background: #f4eee5; }
+.policy-section details { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.policy-section summary { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; list-style: none; cursor: pointer; font-size: 14px; font-weight: 800; }
+.policy-section summary::-webkit-details-marker { display: none; }
+.policy-section summary span { color: var(--orange); font-size: 22px; transition: transform .25s; }
+.policy-section details[open] summary span { transform: rotate(45deg); }
+.policy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 4px 0 26px; }
+.policy-grid strong { font-size: 12px; }
+.policy-grid p { margin: 7px 0 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
 
 footer { min-height: 160px; padding: 40px max(5vw, calc((100vw - 1160px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 footer p, footer > span { color: var(--muted); font-size: 12px; }
 .footer-contact { text-align: center; }
 .footer-contact p { margin: 0 0 6px; }
 .footer-contact strong { font-size: 12px; }
+.footer-contact a { display: block; margin-top: 8px; color: var(--orange); font-size: 10px; font-weight: 700; }
 .cat-modal { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; padding: 24px; }
 .cat-modal[hidden] { display: none; }
 .modal-backdrop { position: absolute; inset: 0; background: rgba(48,42,40,.62); backdrop-filter: blur(8px); }
@@ -204,7 +219,7 @@ footer p, footer > span { color: var(--muted); font-size: 12px; }
 .modal-copy { display: flex; flex-direction: column; justify-content: center; padding: 44px; }
 .modal-copy h2 { margin: 8px 0 4px; font-size: 54px; letter-spacing: -.06em; }
 .modal-copy > p { color: var(--muted); font-size: 13px; }
-.modal-copy blockquote { margin: 22px 0 28px; font-family: "Ma Shan Zheng"; font-size: 24px; line-height: 1.5; }
+.modal-copy blockquote { margin: 22px 0 28px; font-family: "STKaiti", "KaiTi", cursive; font-size: 24px; line-height: 1.5; }
 .modal-thumbnails { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .modal-thumb { height: 110px; padding: 0; border: 3px solid transparent; border-radius: 14px; background: #ead5c4; }
 .modal-thumb.active { border-color: var(--orange); }
@@ -232,6 +247,7 @@ body.modal-open { overflow: hidden; }
   .star-layout { grid-template-columns: 1fr; }
   .visit-copy { max-width: 620px; }
   .booking-intro { position: static; }
+  .policy-grid { grid-template-columns: 1fr; gap: 15px; }
 }
 @media (max-width: 600px) {
   .nav-wrap { padding: 18px 20px; }

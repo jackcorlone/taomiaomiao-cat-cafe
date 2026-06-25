@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jackcorlone.github.io/taomiaomiao-cat-cafe/sitemap.xml

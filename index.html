@@ -4,17 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#fff9f1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    />
     <meta
       name="description"
-      content="淘喵喵·猫咖·咖啡厅（徐汇店），日式治愈系猫咖，提供布偶、缅因、英短等猫咪互动与和服体验。"
+      content="淘喵喵猫咖徐汇店，位于凯旋路1726号。布偶、缅因、英短等猫咪互动，日式治愈空间与和服体验，每天09:00—23:00营业。"
     />
+    <meta name="keywords" content="上海猫咖,徐汇猫咖,淘喵喵,猫咖预约,和服体验,凯旋路猫咖" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="淘喵喵 · 猫咖 · 咖啡厅（徐汇店）" />
+    <meta property="og:description" content="来徐汇喝杯咖啡，和猫咪一起慢下来。" />
+    <meta property="og:url" content="https://jackcorlone.github.io/taomiaomiao-cat-cafe/" />
+    <meta property="og:image" content="https://jackcorlone.github.io/taomiaomiao-cat-cafe/assets/social-share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://jackcorlone.github.io/taomiaomiao-cat-cafe/" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>淘喵喵 · 猫咖 · 咖啡厅（徐汇店）</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
@@ -69,7 +78,14 @@
         <div class="hero-visual reveal">
           <div class="blob"></div>
           <div class="hero-photo tilt-card">
-            <img src="./assets/cat-family-hero.png" alt="淘喵喵猫咖里的三只猫咪" />
+            <img
+              src="./assets/cat-family-hero.webp"
+              alt="淘喵喵猫咖里的三只猫咪"
+              width="1672"
+              height="941"
+              fetchpriority="high"
+              decoding="async"
+            />
           </div>
           <div class="float-note note-one">今日营业<br /><strong>09:00—23:00</strong></div>
           <div class="float-note note-two"><span>♡</span> 和服体验</div>
@@ -99,7 +115,7 @@
         <div class="cat-grid">
           <article class="cat-card reveal tilt-card" data-breed="orange" data-cat="orange">
             <div class="card-photo employee-sprite employee-orange">
-              <img src="./assets/cat-employees-v2.png" alt="正面坐着的橘猫橘子" />
+              <img src="./assets/cat-employees-v2.webp" alt="正面坐着的橘猫橘子" width="1536" height="1024" loading="lazy" decoding="async" />
               <span class="mood">好奇宝宝</span>
             </div>
             <div class="card-copy">
@@ -109,7 +125,7 @@
           </article>
           <article class="cat-card reveal tilt-card" data-breed="ragdoll" data-cat="nuomi">
             <div class="card-photo employee-sprite employee-nuomi">
-              <img src="./assets/cat-employees-v2.png" alt="完整露出脸部和身体的布偶猫糯米" />
+              <img src="./assets/cat-employees-v2.webp" alt="完整露出脸部和身体的布偶猫糯米" width="1536" height="1024" loading="lazy" decoding="async" />
               <span class="mood">睡觉冠军</span>
             </div>
             <div class="card-copy">
@@ -119,7 +135,7 @@
           </article>
           <article class="cat-card reveal tilt-card" data-breed="maine" data-cat="pudding">
             <div class="card-photo employee-sprite employee-pudding">
-              <img src="./assets/cat-employees-v2.png" alt="完整露出脸部和身体的缅因猫布丁" />
+              <img src="./assets/cat-employees-v2.webp" alt="完整露出脸部和身体的缅因猫布丁" width="1536" height="1024" loading="lazy" decoding="async" />
               <span class="mood">巡店店长</span>
             </div>
             <div class="card-copy">
@@ -129,7 +145,7 @@
           </article>
           <article class="cat-card reveal tilt-card" data-breed="british" data-cat="blueberry">
             <div class="card-photo employee-sprite employee-blueberry">
-              <img src="./assets/cat-employees-v2.png" alt="完整露出脸部和身体的英短猫蓝莓" />
+              <img src="./assets/cat-employees-v2.webp" alt="完整露出脸部和身体的英短猫蓝莓" width="1536" height="1024" loading="lazy" decoding="async" />
               <span class="mood">毛线达人</span>
             </div>
             <div class="card-copy">
@@ -152,8 +168,8 @@
         <div class="star-layout">
           <article class="daily-star reveal">
             <div class="star-photo gallery-crop crop-maine-face">
-              <img src="./assets/cat-daily-gallery.png" alt="今日宠物明星缅因猫布丁" />
-              <span class="star-badge">今日宠物明星 · 06月25日</span>
+              <img src="./assets/cat-daily-gallery.webp" alt="今日宠物明星缅因猫布丁" width="1536" height="1024" loading="lazy" decoding="async" />
+              <span class="star-badge" id="star-date">今日宠物明星</span>
             </div>
             <div class="star-copy">
               <span class="star-number">NO. 01</span>
@@ -171,20 +187,20 @@
             <ol class="ranking-list">
               <li>
                 <span class="rank rank-one">1</span>
-                <span class="rank-avatar gallery-crop crop-maine-face"><img src="./assets/cat-daily-gallery.png" alt="" /></span>
+                <span class="rank-avatar gallery-crop crop-maine-face"><img src="./assets/cat-daily-gallery.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async" /></span>
                 <div><strong>布丁</strong><small>缅因 · 巡店店长</small></div>
                 <b class="rank-score">328 ♡</b>
               </li>
               <li>
                 <span class="rank">2</span>
-                <span class="rank-avatar gallery-crop crop-ragdoll-face"><img src="./assets/cat-daily-gallery.png" alt="" /></span>
+                <span class="rank-avatar gallery-crop crop-ragdoll-face"><img src="./assets/cat-daily-gallery.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async" /></span>
                 <div><strong>糯米</strong><small>布偶 · 午睡专员</small></div>
                 <b>286 ♡</b>
               </li>
               <li>
                 <span class="rank">3</span>
-                <span class="rank-avatar gallery-crop crop-british-face"><img src="./assets/cat-daily-gallery.png" alt="" /></span>
-                <div><strong>橘子</strong><small>英短 · 玩具管理员</small></div>
+                <span class="rank-avatar gallery-crop crop-british-face"><img src="./assets/cat-daily-gallery.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async" /></span>
+                <div><strong>橘子</strong><small>橘猫 · 玩具管理员</small></div>
                 <b>241 ♡</b>
               </li>
             </ol>
@@ -207,12 +223,12 @@
           <p>打盹、晒太阳、玩毛线，<br />猫咪每天都很会过日子。</p>
         </div>
         <div class="daily-grid reveal" aria-label="猫咪日常生活照片">
-          <figure class="daily-photo photo-1"><img src="./assets/cat-daily-gallery.png" alt="布偶猫在软垫上睡觉" /><figcaption>午后小憩</figcaption></figure>
-          <figure class="daily-photo photo-2"><img src="./assets/cat-daily-gallery.png" alt="缅因猫在窗边看风景" /><figcaption>窗边发呆</figcaption></figure>
-          <figure class="daily-photo photo-3"><img src="./assets/cat-daily-gallery.png" alt="英短猫玩毛线球" /><figcaption>玩耍时间</figcaption></figure>
-          <figure class="daily-photo photo-4"><img src="./assets/cat-daily-gallery.png" alt="橘猫陪伴客人喝咖啡" /><figcaption>咖啡搭子</figcaption></figure>
-          <figure class="daily-photo photo-5"><img src="./assets/cat-daily-gallery.png" alt="三花猫在坐垫上休息" /><figcaption>认真放空</figcaption></figure>
-          <figure class="daily-photo photo-6"><img src="./assets/cat-daily-gallery.png" alt="戴着日式围巾的白色长毛猫" /><figcaption>今日最佳穿搭</figcaption></figure>
+          <figure class="daily-photo photo-1"><img src="./assets/cat-daily-gallery.webp" alt="布偶猫在软垫上睡觉" width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>午后小憩</figcaption></figure>
+          <figure class="daily-photo photo-2"><img src="./assets/cat-daily-gallery.webp" alt="缅因猫在窗边看风景" width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>窗边发呆</figcaption></figure>
+          <figure class="daily-photo photo-3"><img src="./assets/cat-daily-gallery.webp" alt="英短猫玩毛线球" width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>玩耍时间</figcaption></figure>
+          <figure class="daily-photo photo-4"><img src="./assets/cat-daily-gallery.webp" alt="橘猫陪伴客人喝咖啡" width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>咖啡搭子</figcaption></figure>
+          <figure class="daily-photo photo-5"><img src="./assets/cat-daily-gallery.webp" alt="三花猫在坐垫上休息" width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>认真放空</figcaption></figure>
+          <figure class="daily-photo photo-6"><img src="./assets/cat-daily-gallery.webp" alt="戴着日式围巾的白色长毛猫" width="1536" height="1024" loading="lazy" decoding="async" /><figcaption>今日最佳穿搭</figcaption></figure>
         </div>
       </section>
 
@@ -248,7 +264,7 @@
 
       <section class="visit-section" id="visit">
         <div class="visit-visual reveal">
-          <img src="./assets/cafe-map-3d.png" alt="淘喵喵徐汇店的3D卡通位置地图" />
+          <img src="./assets/cafe-map-3d.webp" alt="淘喵喵徐汇店的3D卡通位置地图" width="1672" height="941" loading="lazy" decoding="async" />
           <a
             class="map-link magnetic"
             href="https://uri.amap.com/search?keyword=徐汇区凯旋路1726号105室"
@@ -281,10 +297,10 @@
           <p>填写到店信息，我们会为你预留位置。当前为网页预约演示，正式上线时可接入门店确认系统。</p>
           <div class="booking-note"><span>♡</span> 建议周末及节假日提前预约</div>
         </div>
-        <form class="booking-form reveal" id="booking-form">
+        <form class="booking-form reveal" id="booking-form" novalidate>
           <div class="field-row">
-            <label>怎么称呼你？<input name="name" type="text" placeholder="请输入姓名" required /></label>
-            <label>联系电话<input name="phone" type="tel" placeholder="用于确认预约" required /></label>
+            <label>怎么称呼你？<input name="name" type="text" placeholder="请输入姓名" autocomplete="name" maxlength="30" required /></label>
+            <label>联系电话<input name="phone" type="tel" inputmode="tel" placeholder="用于确认预约" autocomplete="tel" pattern="[0-9+ -]{7,20}" maxlength="20" required /></label>
           </div>
           <div class="field-row">
             <label>到店日期<input name="date" type="date" required /></label>
@@ -311,10 +327,25 @@
               </select>
             </label>
           </div>
-          <label>想对我们说<textarea name="note" rows="3" placeholder="例如：喜欢布偶猫、庆祝生日……"></textarea></label>
+          <label>想对我们说<textarea name="note" rows="3" maxlength="200" placeholder="例如：喜欢布偶猫、庆祝生日……"></textarea></label>
+          <label class="consent-field">
+            <input name="consent" type="checkbox" required />
+            <span>我已阅读预约须知，并同意门店仅为预约确认使用上述信息。</span>
+          </label>
           <button class="submit-button magnetic" type="submit">提交预约申请 <span>↗</span></button>
           <p class="form-status" role="status" aria-live="polite"></p>
         </form>
+      </section>
+
+      <section class="policy-section" id="policy">
+        <details>
+          <summary>预约须知与隐私说明 <span>＋</span></summary>
+          <div class="policy-grid">
+            <div><strong>当前功能</strong><p>本网站仍为演示版本，预约信息不会发送至服务器。请通过页面底部联系人进行正式确认。</p></div>
+            <div><strong>正式上线后</strong><p>仅收集预约所需的姓名、电话、日期和人数，并用于到店确认；不会公开、出售或用于无关营销。</p></div>
+            <div><strong>到店提醒</strong><p>请温柔互动，不追逐或强行抱猫；儿童需由监护人陪同，具体规则以门店现场说明为准。</p></div>
+          </div>
+        </details>
       </section>
     </main>
 
@@ -323,7 +354,7 @@
       <article class="modal-panel">
         <button class="modal-close" type="button" aria-label="关闭猫咪详情" data-close-modal>×</button>
         <div class="modal-main-photo employee-sprite" id="modal-main-photo">
-          <img src="./assets/cat-employees-v2.png" alt="" id="modal-cat-image" />
+          <img src="./assets/cat-employees-v2.webp" alt="" id="modal-cat-image" width="1536" height="1024" decoding="async" />
         </div>
         <div class="modal-copy">
           <span class="kicker">CAT EMPLOYEE PROFILE</span>
@@ -331,8 +362,8 @@
           <p id="modal-cat-meta"></p>
           <blockquote id="modal-cat-story"></blockquote>
           <div class="modal-thumbnails">
-            <button type="button" class="modal-thumb employee-sprite" data-moment="portrait" aria-label="查看正面照片"><img src="./assets/cat-employees-v2.png" alt="" /></button>
-            <button type="button" class="modal-thumb employee-sprite" data-moment="life" aria-label="查看生活照片"><img src="./assets/cat-employees-v2.png" alt="" /></button>
+            <button type="button" class="modal-thumb employee-sprite" data-moment="portrait" aria-label="查看正面照片"><img src="./assets/cat-employees-v2.webp" alt="" width="1536" height="1024" decoding="async" /></button>
+            <button type="button" class="modal-thumb employee-sprite" data-moment="life" aria-label="查看生活照片"><img src="./assets/cat-employees-v2.webp" alt="" width="1536" height="1024" decoding="async" /></button>
           </div>
           <small>点击小图可切换放大照片</small>
         </div>
@@ -344,6 +375,7 @@
       <div class="footer-contact">
         <p>上海市徐汇区凯旋路 1726 号 105 室</p>
         <strong>联系人：许先生 · 1398xxx7321</strong>
+        <a href="#policy">预约须知与隐私说明</a>
       </div>
       <span>每天 09:00—23:00</span>
     </footer>

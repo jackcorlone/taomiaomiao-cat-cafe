@@ -76,17 +76,23 @@ document.addEventListener("keydown", (event) => {
 
 const voteButton = document.querySelector(".vote-button");
 const rankScore = document.querySelector(".rank-score");
+const voteIcon = voteButton.querySelector("span");
+const voteCount = voteButton.querySelector("strong");
+const voteText = document.createTextNode("");
+voteButton.replaceChildren(voteIcon, voteText, voteCount);
+
+const renderVote = (voted) => {
+  voteButton.classList.toggle("voted", voted);
+  voteIcon.textContent = voted ? "♥" : "♡";
+  voteText.textContent = voted ? " 已为布丁加人气 " : " 为布丁加人气 ";
+  voteCount.textContent = voted ? "329" : "328";
+  rankScore.textContent = voted ? "329 ♡" : "328 ♡";
+};
 const savedVote = localStorage.getItem("taomiaomiao-voted-pudding") === "true";
-if (savedVote) {
-  voteButton.classList.add("voted");
-  voteButton.innerHTML = `<span>♥</span> 已为布丁加人气 <strong>329</strong>`;
-  rankScore.textContent = "329 ♡";
-}
+renderVote(savedVote);
 voteButton.addEventListener("click", () => {
   if (voteButton.classList.contains("voted")) return;
-  voteButton.classList.add("voted");
-  voteButton.innerHTML = `<span>♥</span> 已为布丁加人气 <strong>329</strong>`;
-  rankScore.textContent = "329 ♡";
+  renderVote(true);
   localStorage.setItem("taomiaomiao-voted-pudding", "true");
 });
 
@@ -99,7 +105,7 @@ catQuiz.addEventListener("submit", (event) => {
   const purpose = answers.get("purpose");
   const match = personality === "安静温柔" ? "糯米" : personality === "活泼亲人" ? "橘子" : "布丁";
   const time = purpose === "拍照打卡" ? "上午 09:00—12:00" : purpose === "和服体验" ? "下午 14:00—18:00" : "晚间 19:00—21:00";
-  quizResult.innerHTML = `你的猫咪搭子是 <strong>${match}</strong>！推荐在 <strong>${time}</strong> 到店，体验“${purpose}”。`;
+  quizResult.textContent = `你的猫咪搭子是 ${match}！推荐在 ${time} 到店，体验“${purpose}”。`;
   quizResult.classList.add("visible");
   localStorage.setItem("taomiaomiao-quiz-result", JSON.stringify({ personality, purpose, match, time }));
 });
@@ -108,13 +114,22 @@ const dateInput = document.querySelector('input[type="date"]');
 const localToday = new Date();
 localToday.setMinutes(localToday.getMinutes() - localToday.getTimezoneOffset());
 dateInput.min = localToday.toISOString().split("T")[0];
+document.querySelector("#star-date").textContent = `今日宠物明星 · ${String(localToday.getMonth() + 1).padStart(2, "0")}月${String(localToday.getDate()).padStart(2, "0")}日`;
 
 const bookingForm = document.querySelector("#booking-form");
 const formStatus = document.querySelector(".form-status");
 bookingForm.addEventListener("submit", (event) => {
   event.preventDefault();
+  formStatus.classList.remove("error");
+  if (!bookingForm.checkValidity()) {
+    formStatus.textContent = "请完整填写必填信息，并确认预约须知。";
+    formStatus.classList.add("error");
+    bookingForm.reportValidity();
+    return;
+  }
   const formData = new FormData(bookingForm);
-  formStatus.textContent = `收到啦，${formData.get("name")}！这是预约演示，正式上线后门店会联系你确认。`;
+  const guestName = String(formData.get("name")).trim().slice(0, 30);
+  formStatus.textContent = `收到啦，${guestName}！这是预约演示，请联系许先生完成最终确认。`;
   bookingForm.querySelector(".submit-button").textContent = "预约信息已记录 ✓";
 });
 
